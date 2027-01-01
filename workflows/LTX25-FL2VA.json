@@ -686,7 +686,7 @@
   "129:215": {
     "inputs": {
       "lora_name": "LTX_10Eros-v15_LoRA_fro99-avgrank103.safetensors",
-      "strength_model": 0.7,
+      "strength_model": 0.0,
       "model": [
         "129:209",
         0
@@ -723,7 +723,7 @@
   },
   "129:209": {
     "inputs": {
-      "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+      "unet_name": "ltx25_uncensored_v1.1-int8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
